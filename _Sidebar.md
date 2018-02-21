@@ -1,7 +1,7 @@
 ***
 Home Section
 ***
-[Welcome / Gettings started with modding](https://github.com/JMteam09/SFSModLoader/wiki)<br>
+[Welcome / Getting started with modding](https://github.com/JMteam09/SFSModLoader/wiki)<br>
 [What is SFS-ML?](https://github.com/JMteam09/SFSModLoader/wiki/What-is-SFSModLoader%3F)<br><br>
 ***
 Tutorial Section
