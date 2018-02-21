@@ -55,4 +55,4 @@ namespace TestMod1
 Now you compile your awesome mod.<br>
 You place it in %your game directory%/%sfs name% data/SFSML/mods/normal/<br>
 Restart the game and look how good your dev skills are!!<br>
--> Tutorial two: Adding a config.
+-> [Tutorial two: Adding a config.](https://github.com/JMteam09/SFSModLoader/wiki/Tutorial-two:-Adding-a-config.)
