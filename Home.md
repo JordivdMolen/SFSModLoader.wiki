@@ -1,2 +1,9 @@
-Welcome to the SFSModLoader wiki!
-Here we will explain how to create your own mod for SFS!
+# Welcome to the SFSModLoader wiki!<br>
+Here we will explain how to create your own mod for SFS!<br>
+
+What do you need/What do we recommend?
+
+1. IDE (I personally use Visual Studio Community Edition 2017)
+2. A copy of [Unity](https://unity3d.com/get-unity/download) or [the UnityEngine.blah blah.dll's](https://github.com/JMteam09/SFSModLoader/tree/master/Imports)
+2. P.S. You don't need all the Unity.*.dll's. Start with UnityEngine.dll and add others when you need them.
+3. A copy of the ModLoader. Using an outdated version is fine aslong as we didn't change function that you are using!
