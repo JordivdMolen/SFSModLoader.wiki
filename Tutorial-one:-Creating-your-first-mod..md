@@ -26,6 +26,7 @@ We have been so nice to create a MyMod class for you to setup a good template.<b
 So you change your **main** class to this:<br>
 ```csharp
 using SFSML;
+using SFSML.Attributes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -33,6 +34,7 @@ using System.Text;
 
 namespace TestMod1
 {
+    [MyModEntryPoint] //This tells the modloader this is the class that implements MyMod and is your main class
     class I_Do_not_know_da_wae : MyMod
     {
         public I_Do_not_know_da_wae() : base("{YOUR MOD NAME HERE}","{YOUR MOD DESCRIPTION HERE}","{YOUR VERSION HERE}")
