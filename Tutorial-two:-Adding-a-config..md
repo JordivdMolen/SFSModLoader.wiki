@@ -7,6 +7,7 @@ Lets create a configuration class. (You can place this one in the same file)<br>
 ```cs
 namespace TestMod1
 {
+    [MyModEntryPoint] //This tells the modloader this is the class that implements MyMod and is your main class
     class I_Do_not_know_da_wae : MyMod
     {
         public I_Do_not_know_da_wae() : base("{YOUR MOD NAME HERE}","{YOUR MOD DESCRIPTION HERE}","{YOUR VERSION HERE}")
