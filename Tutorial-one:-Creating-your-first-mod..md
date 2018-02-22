@@ -1,10 +1,10 @@
 # Hi there modder,
 Got setup and are ready and on fire to smash that keyboard like you've never done before?<br>
 We got good news for you, you don't have to.<br>
-We've made sure its as easy as possible to create mods!<br>
+We've made sure it's as easy as possible to create mods!<br>
 <br>
-First you open whatever IDE you have installed. (I do **NOT** recommend Notepad++.exe).<br>
-You create a new C# Class Liberary project since we want our output to be a .dll file.<br>
+First you open your preferred IDE. (Notepad++ is **NOT** an IDE. It is a text editor.).<br>
+You create a new C# Class Library project since we want our output to be a .dll file.<br>
 Then you import UnityEngine.dll and Assembly-CSharp.dll.<br>
 When you got your first class in it should/could look like this:<br>
 
@@ -37,9 +37,9 @@ namespace TestMod1
     [MyModEntryPoint] //This tells the modloader this is the class that implements MyMod and is your main class
     class I_Do_not_know_da_wae : MyMod
     {
-        public I_Do_not_know_da_wae() : base("{YOUR MOD NAME HERE}","{YOUR MOD DESCRIPTION HERE}","{YOUR VERSION HERE}")
+        public I_Do_not_know_da_wae() : base("{MOD NAME}","{MOD DESCRIPTION}","{MOD VERSION}")
         {
-            //Only assign variables here. doing mod related things meight result in errors!
+            //Only assign variables here. Doing mod related things might result in errors!
         }
         protected override void onLoad()
         {
@@ -49,7 +49,7 @@ namespace TestMod1
 
         protected override void onUnload()
         {
-            //Not in use atm. will never be calld. dont worry
+            //Not in use at the moment. Will never be called. Don't worry
         }
     }
 }
